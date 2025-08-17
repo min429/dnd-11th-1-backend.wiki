@@ -1,3 +1,11 @@
+<p align=center>
+  <a href="https://quill-plastic-e49.notion.site/DND-11-1-97cf9f521a4147d3a331838c4be41978?pvs=4">팀 노션</a>
+  &nbsp; | &nbsp;
+  <a href="https://www.figma.com/design/XSbxTlqdxABImKvKWAnsda/%EC%97%AC%ED%96%89-%EB%A9%94%EC%9D%B4%ED%8A%B8?node-id=19-5&t=tHCoOWQBjfgDs21B-0">figma</a> 
+</p>
+
+---
+
 <div align="left">
   
 ## 목차
